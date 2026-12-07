@@ -1,4 +1,4 @@
-# Ex02 Time Table
+# Ex04 Slot Time Table
 ## Date:04.12.26
 
 ## AIM
